@@ -1,1 +1,1 @@
-Welcome to the fullstack_homework wiki!
+Welcome to the homework wiki!
