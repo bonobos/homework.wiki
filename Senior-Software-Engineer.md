@@ -12,9 +12,11 @@ Submit your application on Github with a README file with build instructions, an
 
 ## Goal #2: Make an HTTP API to search the data
 Create an HTTP API to search the data you loaded into the database in Goal #1 by product name.
-* The response should include product and inventory data for the matched product. When there is no exact match on the product name, the closest product name should be returned. Searching for "washed chimps" would return the "washed chinos" product for example
-* The response should be in JSON
-* Add a test to verify the HTTP API works
+- The response should include product and inventory data for the matched product. When there is no exact match on the product name, the closest product name should be returned.
+  - Do not use any external libraries to accomplish this functionality
+  - Searching for "washed chimps" would return the "washed chinos" product for example
+- The response should be in JSON
+- Add a test to verify the HTTP API works
 
 ## Goal #3: Make a webpage that displays the data
 
