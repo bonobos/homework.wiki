@@ -19,7 +19,7 @@ Create an HTTP API to search the data you loaded into the database in Goal #1 by
   - When there is no exact match on the product name, the closest product name should be returned
     - Searching for "washed chimps" would return the "washed chinos" product for example
     - Searching for "wish" would return the "washed chinos" product for example
-- Do not use any external libraries to accomplish this functionality
+    - Do not use any external libraries to accomplish this functionality
 - The response should be in JSON
 - Add tests to verify the HTTP API works as expected
 
