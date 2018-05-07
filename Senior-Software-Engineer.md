@@ -1,5 +1,5 @@
 # Background
-Your mission is to create a webpage that displays a list of e-commerce products. We expect it will take 3-4 hours to build this, and you have 1 week to submit your solution. The reason we do homeworks is so that people can code in their natural environment where they are comfortable. This way we can rely less on in-person coding during an interview.
+Your mission is to create a webpage that displays a list of e-commerce products. We expect it will take 3-4 hours to build this but you have multiple days to submit your solution. The reason we do homeworks is so that people can code in their natural environment where they are comfortable. This way we can rely less on in-person coding during an interview.
 
 # Guidelines
 Before starting the homework we recommend reading it in its entirety so that you have a broad understanding of what you're building. You can use any languages, databases and tools you want.
